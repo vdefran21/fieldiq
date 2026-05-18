@@ -2,7 +2,7 @@
   "dependencies": {
     "@usebruno/cli": "3.0.2",
     "@faker-js/faker": "^9.6.0",
-    "axios": "^1.8.4"
+    "axios": "^1.16.1"
   },
   "scripts": {
     "test": "bru run --env instance-a --sandbox=developer --reporter-html ./results/output.html --reporter-json ./results/output.json",
